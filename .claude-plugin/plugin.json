@@ -1,0 +1,1 @@
+{ "name": "welcome-skin", "version": "0.1.0", "description": "Remplace le logo de l'écran d'accueil par un art ASCII animé défini dans .env (variable SKIN)", "types": "./types/index.d.ts" }
