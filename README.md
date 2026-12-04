@@ -61,7 +61,7 @@ Une variable absente de `.env` reprend la valeur de `.env.example`. Seule except
 Pour une session :
 
 ```bash
-claude --plugin-dir ../claude-code-skin
+claude --plugin-dir ../claude-buddy-skin
 ```
 
 Pour toutes les sessions (y compris l'application desktop), ajouter le chemin dans `~/.claude/settings.json` :
@@ -69,7 +69,7 @@ Pour toutes les sessions (y compris l'application desktop), ajouter le chemin da
 ```json
 {
   "env": {
-    "CLAUDE_CODE_PLUGIN_DIRS": "/chemin/vers/claude-code-skin"
+    "CLAUDE_CODE_PLUGIN_DIRS": "/chemin/vers/claude-buddy-skin"
   }
 }
 ```
