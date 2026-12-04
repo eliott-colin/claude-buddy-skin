@@ -1,10 +1,10 @@
 import { atom, read, update } from "claude-code";
 import type { Register } from "claude-code";
 
-const frame = atom({ plugin: "welcome-skin", key: "frame" } as const, 0);
-const art = atom({ plugin: "welcome-skin", key: "art" } as const, [] as string[]);
-const effect = atom({ plugin: "welcome-skin", key: "effect" } as const, "radial");
-const palette = atom({ plugin: "welcome-skin", key: "palette" } as const, [] as string[]);
+const frame = atom({ plugin: "claude-buddy-skin", key: "frame" } as const, 0);
+const art = atom({ plugin: "claude-buddy-skin", key: "art" } as const, [] as string[]);
+const effect = atom({ plugin: "claude-buddy-skin", key: "effect" } as const, "radial");
+const palette = atom({ plugin: "claude-buddy-skin", key: "palette" } as const, [] as string[]);
 
 // Palette de secours si aucun COLORn valide : argent → rose → lavande → bleu glacé.
 const DEFAULT_PALETTE = [

@@ -1,6 +1,16 @@
-# welcome-skin
+# claude-buddy-skin
 
 Mod Claude Code qui remplace le logo de l'écran d'accueil par un art ASCII ou braille au choix, animé par des ondes de couleur (argent, rose, lavande, bleu glacé).
+
+## Aperçu
+
+Deux exemples de rendu, obtenus avec les préréglages fournis dans le dépôt :
+
+| Griffith (`.env.griffith.example`) | Lucy (`.env.lucy.example`) |
+| --- | --- |
+| ![Logo Griffith en braille, dégradé de rouges](docs/screenshots/griffith.png) | ![Logo Lucy en braille, dégradé pastel](docs/screenshots/lucy.png) |
+
+Ces préréglages ne sont que des points de départ : vous pouvez personnaliser votre claude-buddy comme vous le souhaitez, en choisissant le dessin, l'animation et les couleurs. Les sections suivantes détaillent chaque réglage.
 
 ## Choisir son logo
 
@@ -51,7 +61,7 @@ Une variable absente de `.env` reprend la valeur de `.env.example`. Seule except
 Pour une session :
 
 ```bash
-claude --plugin-dir ../claude-code-skin
+claude --plugin-dir ../claude-buddy-skin
 ```
 
 Pour toutes les sessions (y compris l'application desktop), ajouter le chemin dans `~/.claude/settings.json` :
@@ -59,10 +69,12 @@ Pour toutes les sessions (y compris l'application desktop), ajouter le chemin da
 ```json
 {
   "env": {
-    "CLAUDE_CODE_PLUGIN_DIRS": "/chemin/vers/claude-code-skin"
+    "CLAUDE_CODE_PLUGIN_DIRS": "/chemin/vers/claude-buddy-skin"
   }
 }
 ```
+
+> **Avant de lancer une commande copiée depuis ce README, la relire.** Les commandes ci-dessous modifient `~/.claude/settings.json`. Vérifier que le chemin ciblé est le bon et lancer la commande depuis la racine du dépôt.
 
 Pour le faire depuis le terminal sur Mac ou Linux, lancer depuis la racine du dépôt :
 
